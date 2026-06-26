@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "154629962833",
+    "project_id": "alahsa-decor",
+    "storage_bucket": "alahsa-decor.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:154629962833:android:d9beea229bb11139c5cc70",
+        "android_client_info": {
+          "package_name": "com.example.al_ahsa_decor_contracting"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQfHgVEr6js47tBPNvxAW8SGtnZuYh71Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
